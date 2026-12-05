@@ -1,0 +1,1 @@
+GitHub Pages: Inhalt dieses Ordners in ein Repository hochladen (index.html muss im Stammordner liegen). Pages aus main / root aktivieren. HTTPS-Link in Safari öffnen, zum Home-Bildschirm hinzufügen, App online öffnen, Offline-Status prüfen, anschließend Flugmodus testen. Kader nur lokal eingeben. Regelmäßig JSON-Backup exportieren. Keine Spielerdaten in GitHub hochladen.
