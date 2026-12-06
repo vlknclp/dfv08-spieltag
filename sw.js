@@ -1,4 +1,4 @@
-const CACHE='dfv08-shell-v10-3';
+const CACHE='dfv08-shell-v11';
 const ROOT=new URL('./',self.location.href);
 const INDEX=new URL('index.html',ROOT).href;
 const ASSETS=['index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'].map(p=>new URL(p,ROOT).href);
